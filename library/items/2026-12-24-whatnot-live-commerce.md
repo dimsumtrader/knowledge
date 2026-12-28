@@ -15,7 +15,7 @@ topics:
   - "[[growth]]"
 transcript: "https://podscripts.co/podcasts/my-first-million/whatnot-founder-this-is-the-future-of-e-commerce"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-whatnot-live-commerce.txt]]"
+raw_transcript: "[[raw/2026-12-24-whatnot-live-commerce]]"
 ---
 
 # Whatnot founder: This is the future of e-commerce
@@ -78,6 +78,7 @@ Shaan Puri and Sam Parr talk with Grant Lafontaine, co-founder and CEO of Whatno
 
 - [[2026-12-24-nik-storonsky-revolut-product-bets|Nik Storonsky — Revolut Product Bets]] — another founder on growth: organic product-led growth and strict cohort curves for new bets
 - [[2026-12-24-raj-shamani-youtube-podcast|Raj Shamani — YouTube Podcast]] — starting narrow and dominating a niche before expanding
+- [[2026-12-27-daniel-priestley-chris-koerner-passive-income|Daniel Priestley & Chris Koerner — Starting a Business in 2027]] — cheap validation, demand before supply, and doing unscalable work to learn what blocks demand
 
 ## Related Topics
 

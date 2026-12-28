@@ -17,7 +17,7 @@ topics:
   - "[[ai]]"
 transcript: "https://www.youtube.com/watch?v=drrMoBocXZ0"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-vlad-tenev-robinhood-ai-wealth.txt]]"
+raw_transcript: "[[raw/2026-12-24-vlad-tenev-robinhood-ai-wealth]]"
 ---
 
 # Robinhood CEO: How to Build Wealth in the AI Era (Before It's Too Late)

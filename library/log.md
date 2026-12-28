@@ -73,3 +73,16 @@ Append-only timeline of ingests, queries, filed briefs, and lints. Newest entrie
 - Created `raw/` with the full raw transcript for all 21 items, salvaged from working files on the box; each note links it via `raw_transcript`.
 - Added `SCHEMA.md` (conventions) and this `log.md`. Added a pointer line to `index.md`.
 - Nothing pushed to GitHub; sync stays on the weekly batch.
+
+## [2026-12-25] lint | Convert library/raw/ transcripts from .txt to .md
+- Converted all 21 raw transcripts in `raw/` from `.txt` to `.md` so they open natively in Obsidian and on GitHub (Karpathy-style Markdown raw layer).
+- Each `.md` raw file has minimal YAML frontmatter (type: raw-transcript, source, item) followed by the original transcript bytes unchanged; verified byte-for-byte against the `.txt` originals. Old `.txt` files removed.
+- Updated `raw_transcript` in all 21 item notes from `raw/<slug>.txt` to `raw/<slug>`.
+- Updated `SCHEMA.md` to `raw/<slug>.md`, documented the raw frontmatter, and noted the `-path:raw` Graph View filter.
+- Nothing pushed to GitHub; sync stays on the weekly batch.
+
+## [2026-12-27] ingest | Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner
+- Note: [[2026-12-27-daniel-priestley-chris-koerner-passive-income]] · Type: podcast · Topics: [[growth]], [[ai]] · Transcript: full (official RSS podcast:transcript, Flightcast VTT, ~34,876 words)
+- Raw: [[raw/2026-12-27-daniel-priestley-chris-koerner-passive-income]]
+- Bidirectional related notes: Whatnot, Guillaume Moubeche, Jack Gaul, Adam Levy.
+- Nothing pushed to GitHub; sync stays on the weekly batch.

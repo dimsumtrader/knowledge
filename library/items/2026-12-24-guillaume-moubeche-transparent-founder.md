@@ -17,7 +17,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://mfmpod.com/podcast/i-interviewed-the-most-transparent-founder-ever-and-he-revealed-his-bank-balance/"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-guillaume-moubeche-transparent-founder.txt]]"
+raw_transcript: "[[raw/2026-12-24-guillaume-moubeche-transparent-founder]]"
 ---
 
 # I interviewed the most transparent founder ever (and he revealed his bank balance) | Guillaume Moubeche (lemlist)
@@ -70,6 +70,7 @@ Sam Parr interviews Guillaume Moubeche, co-founder and now chairman of lemlist, 
 
 - [[2026-12-24-nik-storonsky-revolut-product-bets|Nik Storonsky — Revolut Product Bets]] — a scaled fintech founder on execution beating idea novelty and quantitative management
 - [[2026-12-24-mohnish-pabrai-warren-buffett|Mohnish Pabrai — Warren Buffett]] — investing lens: compounding, aligned incentives, and long-term ownership
+- [[2026-12-27-daniel-priestley-chris-koerner-passive-income|Daniel Priestley & Chris Koerner — Starting a Business in 2027]] — founder playbooks for starting lean: founder opportunity fit, fast cheap tests, and bootstrapped paths to profit
 
 ## Related Topics
 

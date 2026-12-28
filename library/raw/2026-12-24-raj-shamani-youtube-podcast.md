@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/21313bdd-f618-46a9-9fb0-58855c1f2b96"
+item: "[[2026-12-24-raj-shamani-youtube-podcast]]"
+---
+
 ## Transcript
 
 ## Who Is Raj Shamani?

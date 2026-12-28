@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/7d31fef0-0dc5-4b25-9d93-8903ec3cf53c"
+item: "[[2026-12-24-jefferson-fisher-gaslighting-communication]]"
+---
+
 [00:00:00.00] What are the five most important things for anyone who's striving to be a masterful communicator, to get what they want out of life?
 [00:00:07.50] The first is authenticity, and presence is the highest form of authenticity.
 [00:00:12.00] Okay, on that point, I'm gonna play this video on the screen that went viral of Marty Cyrus and Amy Campbell.

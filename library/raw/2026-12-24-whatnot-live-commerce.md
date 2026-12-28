@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/a8ce5b82-bafe-4c94-8643-6dc1d323b50b"
+item: "[[2026-12-24-whatnot-live-commerce]]"
+---
+
 
 00:00
 You built a company that is worth $20 billion.

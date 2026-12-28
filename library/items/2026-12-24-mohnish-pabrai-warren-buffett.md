@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://www.youtube.com/watch?v=HmUQKXMM6Nk"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-mohnish-pabrai-warren-buffett.txt]]"
+raw_transcript: "[[raw/2026-12-24-mohnish-pabrai-warren-buffett]]"
 ---
 
 # The untold stories of Warren Buffett (told by his student) ft. Mohnish Pabrai

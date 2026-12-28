@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://rss.flightcast.com/transcripts/01KCRHNBH0S44AXNA2NW1H4YEH.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-jefferson-fisher-gaslighting-communication.txt]]"
+raw_transcript: "[[raw/2026-12-24-jefferson-fisher-gaslighting-communication]]"
 ---
 
 # The Gaslighting & Conversation Expert: This Is A Sign You’ll Divorce in 10 Years!

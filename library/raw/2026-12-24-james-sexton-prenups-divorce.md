@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/859cf3f4-2505-4f9b-8d54-c31fc190327d"
+item: "[[2026-12-24-james-sexton-prenups-divorce]]"
+---
+
 [00:00:04] More and more people are getting prenups.
 [00:00:05] You said to me that a lot of people contact you these days asking for you to help with prenups.
 [00:00:09] One of the interesting things we were talking about before we started filming was it's really uncomfortable to turn to your partner and ask them for a prenup.

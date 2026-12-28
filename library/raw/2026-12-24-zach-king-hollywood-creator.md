@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/ed914de1-4fc5-402d-a28b-542fff703768"
+item: "[[2026-12-24-zach-king-hollywood-creator]]"
+---
+
 [0:00:00] Disney called us. They brought us in for a meeting, and we were like, this is going to be awesome or this is just going to be like really bad. >> Today we're joined by Zach King. He's a film school reject who went on to build an audience of over 150 million people, and [music] he's one of very few creators who's won every era of the internet. Vine, YouTube, Instagram, [music] and TikTok. We're sitting down with him to talk about where his ideas come from. We'll cover the moment he knew he wanted to be a filmmaker, how he went [music] from 6 second Vines to billions of views, and how he's planning to finally achieve his childhood dream. [music]
 [0:00:30] >> Do you turn down a $22 million budget? >> Mhm. Yeah. >> That's That's like a [laughter] >> It's a terrible headline, right? [music] I feel like it'd be fitting cuz I got into magic as a kid. Let's just pretend we're brainstorming a YouTube video. >> Okay. >> Okay. >> Give me a title for that YouTube video. You guys can talk about it. >> Any Any video. >> Any video. I mean, make it, you know, in the in the kind of the YouTube zeitgeist today. What would you What would be a popular What would show up on the homepage for a
 [0:01:03] viewer? >> I lived in the zoo for a month. >> I lived in the zoo for a month. If we could cast any YouTube creator in this, who would it be? >> Can we do two? Or no? >> Sure. >> I think Ryan Trahan and Maya Higa. >> Okay. So Ryan Trahan and Maya Higa. >> Yeah. >> So I lived in the zoo for a month. >> Yeah. >> And what zoo are we going to pick? Cuz there's a lot of options. I don't want to plant anything in your mind, but I feel like go really big with it. Like

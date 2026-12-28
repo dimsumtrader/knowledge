@@ -16,7 +16,7 @@ topics:
   - "[[growth]]"
 transcript: "https://singjupost.com/colin-and-samir-interview-raj-shamani-how-he-built-the-biggest-podcast-on-youtube-transcript/"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-raj-shamani-youtube-podcast.txt]]"
+raw_transcript: "[[raw/2026-12-24-raj-shamani-youtube-podcast]]"
 ---
 
 # How Raj Shamani Built YouTube’s #1 Podcast

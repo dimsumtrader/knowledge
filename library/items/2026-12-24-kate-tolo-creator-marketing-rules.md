@@ -15,7 +15,7 @@ topics:
   - "[[growth]]"
 transcript: "https://www.youtube.com/watch?v=Ak-YNIBqEjI"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-kate-tolo-creator-marketing-rules.txt]]"
+raw_transcript: "[[raw/2026-12-24-kate-tolo-creator-marketing-rules]]"
 ---
 
 # 11 Marketing Rules Every YouTuber Needs to Know ft. Kate Tolo
