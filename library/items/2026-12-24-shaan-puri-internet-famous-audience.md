@@ -16,7 +16,7 @@ topics:
   - "[[growth]]"
 transcript: "https://www.youtube.com/watch?v=47jy_FxuuBg"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-shaan-puri-internet-famous-audience.txt]]"
+raw_transcript: "[[raw/2026-12-24-shaan-puri-internet-famous-audience]]"
 ---
 
 # i got internet famous... if i started again from scratch, here's what I'd do this time

@@ -15,7 +15,7 @@ topics:
   - "[[relationships]]"
 transcript: "https://rss.flightcast.com/transcripts/01KH6XSNQX6T6JPA3HESDARJGR.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-james-sexton-stay-in-love.txt]]"
+raw_transcript: "[[raw/2026-12-24-james-sexton-stay-in-love]]"
 ---
 
 # World No.1 Divorce Lawyer: This Is A Sign You’ll Divorce In 10 Years!

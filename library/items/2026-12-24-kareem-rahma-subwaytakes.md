@@ -16,7 +16,7 @@ topics:
   - "[[growth]]"
 transcript: "https://www.youtube.com/watch?v=TIqA43EeVLI"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-kareem-rahma-subwaytakes.txt]]"
+raw_transcript: "[[raw/2026-12-24-kareem-rahma-subwaytakes]]"
 ---
 
 # How SubwayTakes Became the New Late Night ft. Kareem Rahma

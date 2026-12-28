@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://rss.flightcast.com/transcripts/01M0ZPY4TQJ3P79EJ838S4NJAD.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-andrew-huberman-sleep-protocols.txt]]"
+raw_transcript: "[[raw/2026-12-24-andrew-huberman-sleep-protocols]]"
 ---
 
 # Andrew Huberman: The Real Reason You Can't Get Deep Sleep & Wake Up Exhausted

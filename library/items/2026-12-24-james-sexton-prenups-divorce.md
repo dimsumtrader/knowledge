@@ -15,7 +15,7 @@ topics:
   - "[[relationships]]"
 transcript: "https://rss.flightcast.com/transcripts/01M4BFEBPEK1CKAKZ2BYPSHPK1.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-james-sexton-prenups-divorce.txt]]"
+raw_transcript: "[[raw/2026-12-24-james-sexton-prenups-divorce]]"
 ---
 
 # Most Replayed Moment: Why You Need A Prenup And How To Avoid Divorce!

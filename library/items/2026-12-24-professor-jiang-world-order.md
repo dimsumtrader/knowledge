@@ -15,7 +15,7 @@ topics:
   - "[[geopolitics]]"
 transcript: "https://rss.flightcast.com/transcripts/01M243XAN33DBKT1N5844WSMAV.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-professor-jiang-world-order.txt]]"
+raw_transcript: "[[raw/2026-12-24-professor-jiang-world-order]]"
 ---
 
 # Professor Jiang: Three Predictions On the Collapse of the World Order

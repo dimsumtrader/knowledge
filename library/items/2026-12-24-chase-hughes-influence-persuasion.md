@@ -15,7 +15,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://rss.flightcast.com/transcripts/01KM20WJPKDT9BP9EYAD6AFJJ8.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-chase-hughes-influence-persuasion.txt]]"
+raw_transcript: "[[raw/2026-12-24-chase-hughes-influence-persuasion]]"
 ---
 
 # Manipulation Expert: How To Influence Anyone & Make Them Do Exactly What You Want! - Chase Hughes

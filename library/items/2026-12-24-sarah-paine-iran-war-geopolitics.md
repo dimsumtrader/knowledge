@@ -15,7 +15,7 @@ topics:
   - "[[geopolitics]]"
 transcript: "https://rss.flightcast.com/transcripts/01M5NXR742DT1QNDCDPS193Q51.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-sarah-paine-iran-war-geopolitics.txt]]"
+raw_transcript: "[[raw/2026-12-24-sarah-paine-iran-war-geopolitics]]"
 ---
 
 # 90 Million People: Why Iran Is The Most Incompetent War In Human History

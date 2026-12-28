@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/0fbeb81c-905c-4b36-a28c-f91ec6484a5a"
+item: "[[2026-12-24-nik-storonsky-revolut-product-bets]]"
+---
+
 John Collison
 Do you want to go head-to-head Amex Platinum and Chase Sapphire?
 

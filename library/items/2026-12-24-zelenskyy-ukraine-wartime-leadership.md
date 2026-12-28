@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://rss.flightcast.com/transcripts/01M53CGQ1FY66A1WPVXBRD1ZKG.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-zelenskyy-ukraine-wartime-leadership.txt]]"
+raw_transcript: "[[raw/2026-12-24-zelenskyy-ukraine-wartime-leadership]]"
 ---
 
 # President Zelenskyy: Leading Ukraine Through War and the Cost of Peace

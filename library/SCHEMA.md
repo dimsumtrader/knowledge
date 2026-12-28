@@ -16,7 +16,9 @@ library/
 ```
 
 - Item notes: `items/YYYY-MM-DD-short-slug.md` (date saved).
-- Raw sources: `raw/YYYY-MM-DD-short-slug.txt`, same slug as the item note. Never edit a raw file after saving.
+- Raw sources: `raw/YYYY-MM-DD-short-slug.md`, same slug as the item note. Never edit a raw file after saving.
+- Each raw file starts with minimal YAML frontmatter (`type: raw-transcript`, `source: "<url>"`, `item: "<slug>"`), followed by the transcript body exactly as retrieved, byte for byte.
+- To hide raw transcripts from Obsidian's Graph View, add the filter `-path:raw` under Graph View → Filters → Search.
 - Topic hubs: `topics/<topic>.md`.
 - Briefs: `briefs/YYYY-MM-DD-short-slug.md`.
 
@@ -42,7 +44,7 @@ topics:
   - "[[growth]]"
 transcript: "where the full text came from"
 transcript_status: full
-raw_transcript: "`raw/YYYY-MM-DD-short-slug.txt`"
+raw_transcript: "<wikilink to raw/YYYY-MM-DD-short-slug, no extension>"
 ---
 ```
 

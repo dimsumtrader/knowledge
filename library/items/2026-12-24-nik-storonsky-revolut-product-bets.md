@@ -17,7 +17,7 @@ topics:
   - "[[growth]]"
 transcript: "https://share.transistor.fm/s/dd3ec675/transcript.txt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-nik-storonsky-revolut-product-bets.txt]]"
+raw_transcript: "[[raw/2026-12-24-nik-storonsky-revolut-product-bets]]"
 ---
 
 # Nik Storonsky: The most uncompromising banking CEO

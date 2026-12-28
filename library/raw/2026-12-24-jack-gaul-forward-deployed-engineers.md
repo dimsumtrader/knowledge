@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/c14ef4d2-3458-4a32-9659-c82432630bde"
+item: "[[2026-12-24-jack-gaul-forward-deployed-engineers]]"
+---
+
 [00:00:00] SPEAKER_01: The fastest growing role right now in software tech companies is forward deployed engineering. It's exploding. Just in the past year, it grew 400%. And I feel like nobody understands what the hell this role is.
 
 [00:00:11] SPEAKER_00: Forward deployed engineers traditionally are software engineers that get deployed to a customer. To interact directly with a customer, possibly embed with the customer on site, maybe even with a badge.

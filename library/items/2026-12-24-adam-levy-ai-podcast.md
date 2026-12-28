@@ -17,7 +17,7 @@ topics:
   - "[[growth]]"
 transcript: "local faster-whisper small.en (float32) transcription of the RSS enclosure MP3"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-adam-levy-ai-podcast.txt]]"
+raw_transcript: "[[raw/2026-12-24-adam-levy-ai-podcast]]"
 ---
 
 # He Built an AI Podcast and It Became the #1 Show. ft. Adam Levy
@@ -98,6 +98,7 @@ The conversation moves from how the show works to what it means for creators. Ad
 - [[2026-12-24-shaan-puri-internet-famous-audience|Shaan Puri — Internet Famous, Starting From Scratch]] — the creator side of the same AI shift: authenticity stands out as AI makes slick content cheap
 - [[2026-12-24-kareem-rahma-subwaytakes|Kareem Rahma — SubwayTakes]] — SubwayTakes, one of the daily shows Samir cites as proof that a daily habit is the stickiest media product
 - [[2026-12-24-jack-gaul-forward-deployed-engineers|Jack Gaul — Forward Deployed Engineers]] — applied AI inside companies: coding agents make building cheap, so judgment and closeness to customers matter more
+- [[2026-12-27-daniel-priestley-chris-koerner-passive-income|Daniel Priestley & Chris Koerner — Starting a Business in 2027]] — AI content and real faces: platforms deprioritizing slop, and AI as a business partner rather than a replacement for judgment
 
 ## Related Topics
 

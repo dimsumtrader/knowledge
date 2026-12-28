@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://rss.flightcast.com/transcripts/01KC50JX0ED2Z0F0VNBCWXXMGA.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-james-clear-discipline-habits.txt]]"
+raw_transcript: "[[raw/2026-12-24-james-clear-discipline-habits]]"
 ---
 
 # Discipline Expert: The Habit That Will Make Or Break Your Entire 2026! James Clear

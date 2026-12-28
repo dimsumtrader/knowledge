@@ -16,7 +16,7 @@ topics:
   - "[[mindset]]"
 transcript: "https://www.youtube.com/watch?v=cRIuJGHBonk"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-zach-king-hollywood-creator.txt]]"
+raw_transcript: "[[raw/2026-12-24-zach-king-hollywood-creator]]"
 ---
 
 # Why Zach King Turned Down $22 Million From Hollywood

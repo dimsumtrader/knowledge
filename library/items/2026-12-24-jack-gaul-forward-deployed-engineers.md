@@ -15,7 +15,7 @@ topics:
   - "[[ai]]"
 transcript: "https://api.substack.com/feed/podcast/transcript/225823589/3ae403f7790edb37bb8f687f7f5b545d.vtt"
 transcript_status: full
-raw_transcript: "[[raw/2026-12-24-jack-gaul-forward-deployed-engineers.txt]]"
+raw_transcript: "[[raw/2026-12-24-jack-gaul-forward-deployed-engineers]]"
 ---
 
 # Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)
@@ -73,6 +73,7 @@ Lenny talks with Jack Gaul, Serval's founding deployed software engineer (employ
 
 - [[2026-12-24-adam-levy-ai-podcast|Adam Levy — AI Podcast]] — applied AI in media: a ~95% autonomous pipeline with scored QA gates
 - [[2026-12-24-vlad-tenev-robinhood-ai-wealth|Vlad Tenev — Robinhood, AI & Wealth]] — AI inside a large company: automate the whole development cycle, every employee manages agents, measure output not tokens
+- [[2026-12-27-daniel-priestley-chris-koerner-passive-income|Daniel Priestley & Chris Koerner — Starting a Business in 2027]] — same shift from the founder side: AI makes building cheap, so demand, customer fit, and judgment matter more
 
 ## Related Topics
 

@@ -1,3 +1,9 @@
+---
+type: raw-transcript
+source: "https://share.snipd.com/episode/01dbd81c-8833-4a26-9da2-1a84fce754a7"
+item: "[[2026-12-24-adam-levy-ai-podcast]]"
+---
+
 [00:00:00.00 --> 00:00:03.04] All right, before we start this episode, I need to play something for you.
 [00:00:03.04 --> 00:00:09.44] You are listening to the Epstein Files, the world's first AI-native investigation
 [00:00:09.44 --> 00:00:13.28] into the case that traditional journalism simply could not handle.
